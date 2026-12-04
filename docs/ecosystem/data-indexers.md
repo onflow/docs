@@ -26,8 +26,8 @@ To begin using Alchemy, developers can [sign up for an account](https://www.alch
 
 ### CoinStats
 
-[CoinStats API](https://coinstats.app/api?utm_source=flow&utm_medium=ecosystem_listing) is a REST API for crypto market and wallet data. On Flow, it returns native FLOW and token balances for Flow EVM addresses (connection ID `flow-wallet`), alongside prices and market data aggregated from 200+ exchanges. Flow Cadence account addresses are not supported.
+[CoinStats API](https://coinstats.app/api?utm_source=flow&utm_medium=ecosystem_listing) is a REST API for crypto market and wallet data. On Flow, it returns native FLOW and token balances and DeFi positions for Flow EVM addresses (connection ID `flow-wallet`), alongside prices and market data aggregated from 200+ exchanges. Flow Cadence account addresses are not supported.
 
 **Getting Started with CoinStats**
 
-To start using CoinStats, [create an API key](https://coinstats.app/api?utm_source=flow&utm_medium=ecosystem_listing); the free tier includes 20,000 credits per month. The [documentation](https://coinstats.app/api-docs) covers the wallet balance endpoints, and the [EVM wallet reference](https://coinstats.app/api-docs/wallet/ethereum-evm) lists Flow EVM with the other supported chains.
+To start using CoinStats, [create an API key](https://coinstats.app/api?utm_source=flow&utm_medium=ecosystem_listing); the free tier includes 20,000 credits per month. The [documentation](https://coinstats.app/api-docs) covers the wallet balance and DeFi endpoints, and the [EVM wallet reference](https://coinstats.app/api-docs/wallet/ethereum-evm) lists Flow EVM with the other supported chains.
