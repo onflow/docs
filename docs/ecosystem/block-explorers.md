@@ -42,6 +42,14 @@ Block explorers are user-friendly online tools that visually present blockchain 
 - [Testnet](https://evm-testnet.flowscan.io/)
 - [Mainnet](https://evm.flowscan.io/)
 
+## Codex Scan [EVM]
+
+Use [Codex Scan](https://scan.codex.io/flow-evm) to look up a Flow EVM transaction by hash and inspect decoded contract calls, token transfers, and swaps.
+
+### Supported networks:
+
+- [Mainnet](https://scan.codex.io/flow-evm)
+
 ## Flow View
 
 [Flow View](https://www.flowview.app/) offers comprehensive tools to view accounts' information, including:
