@@ -47,6 +47,10 @@ Bridges are mechanisms that connect different blockchain networks, enabling secu
 
 [Bridge.Flow.com][11] is a digital asset bridge powered by Superbridge, specifically designed to connect Ethereum and Flow EVM Mainnet. It provides secure and efficient asset transfers between these two major blockchain networks, enabling seamless interoperability for users and developers.
 
+## Bitpont
+
+[Bitpont][12] lets you look up Flow EVM tokens by contract address and request quotes from third-party bridges. For example, you can check the estimated output and delivery time for a transfer from bridged USDC on Flow EVM to USDC on Solana before connecting a wallet.
+
 </div>
 
 [1]: https://stargate.finance/bridge
@@ -60,3 +64,4 @@ Bridges are mechanisms that connect different blockchain networks, enabling secu
 [9]: https://relay.link/bridge
 [10]: https://relay.link/
 [11]: https://bridge.flow.com/
+[12]: https://www.bitpont.com/bridge/networks/evm-747/
